@@ -1,0 +1,17 @@
+1. What is Java?
+Ans- java is a object oreanted  programing languageand that too a high level lang that was found by james gosling in 1995 which was originally named oak. and java is platform indipendent by the term platform independent that is called wora i mean it converts the code into byte code and with the help of jre which is java runtime enviroment we can run it on any os like mac , and linux 
+2. Is Java platform dependent or independent?
+ans- Yes surly java is platform independent as it runs on a princiapl called wora which is write once and run anywhere which itself means that you can write it in any enviroment and run that in same enviromnt as well as you can also run it on diffrent enviroments that is mac, and linux just you should have jvm and jre that is java virutal machine and java runtime enviroment which helps the byte code to interprent in machine code suited to the enviroment that is running on .
+3. What is JVM?
+ans- “JVM stands for Java Virtual Machine. It is a part of the Java Runtime Environment that is responsible for executing Java bytecode.The JVM converts bytecode into machine-specific code, allowing Java programs to run on different platforms. This is what makes Java platform independent.” 
+4. What is JDK and JRE?
+ans- so jdk is called java devloment kit so wat jdk does is its is a collection of tools that hepls to write and run code and  ensures that evrthing regarding java progaming goes streamline . and after that the jre stands for java runtime enviroment so it ensures that the code which is compiled into byte code that should be avalible to ren at diffrent enviroments that to do thatit takes help of its subordinate that is called jvm that is java virtual machine  
+5. Why is Java called “Write Once, Run Anywhere”?
+ans- java is called wore just because it is platform independent that is all because of jvm that is java virtual machine that helps to convert byte code to intrepret into respecyed machine code accoredingto the enviroment that we are useing eg mac os or windows os .
+6.What is a class in Java?
+ans-A class is a blueprint or template used to create objects. It defines properties (variables) and behaviors (methods).
+An object is an instance of a class. It represents a real-world entity and contains actual values.
+For example, if Car is a class, then BMW or Audi are objects created from that class.”
+7. What is an object?
+ans- “An object is an instance of a class. It represents a real-world entity and contains both data (attributes) and behavior (methods).
+For example, if Car is a class, then a specific car like BMW is an object. It will have properties like color and speed, and behaviors like drive and brake.”
