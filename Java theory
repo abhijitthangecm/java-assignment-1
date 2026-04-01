@@ -15,3 +15,53 @@ For example, if Car is a class, then BMW or Audi are objects created from that c
 7. What is an object?
 ans- “An object is an instance of a class. It represents a real-world entity and contains both data (attributes) and behavior (methods).
 For example, if Car is a class, then a specific car like BMW is an object. It will have properties like color and speed, and behaviors like drive and brake.”
+8. What is the main method in Java?
+The main method is the starting point of any Java program. The Java Virtual Machine (JVM) calls this method to begin execution. It must be declared as public static void main(String[] args) so it can be accessed and run properly.
+9. What is the use of System.out.println()?
+System.out.println() is used to display output on the console. It prints the given data and then moves the cursor to the next line. It is commonly used for displaying results and debugging.
+11. What are data types in Java?
+Data types in Java define the type of value a variable can store. They help the compiler allocate memory and ensure correct operations. Java has primitive and non-primitive data types.
+12. Give examples of primitive data types.
+Primitive data types are basic built-in types in Java. Examples include int, float, double, char, boolean, byte, short, and long. They store simple values.
+13. What is a variable?
+A variable is a named memory location used to store data. Its value can change during program execution. Variables help in storing and manipulating data in a program.
+14. How do you declare a variable in Java?
+A variable is declared by specifying its data type followed by its name. You can also assign a value at the time of declaration. Example: int a = 10;
+15. What is the difference between int and float?
+int is used to store whole numbers without decimals, such as 10 or -5. float is used to store decimal numbers like 3.14. Also, float values must end with ‘f’ (e.g., 3.14f).
+16. What is type casting?
+Type casting is the process of converting one data type into another. It can be implicit (automatic) or explicit (manual). It is useful when performing operations between different data types.
+17. What is the default value of int?
+The default value of an int is 0, but only for instance and static variables. Local variables do not have default values and must be initialized before use.
+18. What is a keyword in Java?
+Keywords are reserved words in Java that have special meanings and predefined functions. They cannot be used as identifiers like variable or class names. Examples include int, class, if, and return.
+19. Can we use reserved keywords as variable names?
+No, reserved keywords cannot be used as variable names. They are already defined by Java for specific purposes, and using them will result in a compilation error.
+20. What is the difference between = and ==?
+= is an assignment operator used to assign a value to a variable. == is a comparison operator used to check if two values are equal. It returns true or false.
+21. What is an if statement?
+An if statement is a decision-making statement used to execute a block of code only when a condition is true. It helps in controlling the flow of a program.
+22. Difference between if and switch?
+The if statement is used for checking multiple or complex conditions. The switch statement is used when comparing a variable against fixed values, making code more readable in such cases.
+23. What is a loop?
+A loop is a control structure that repeats a block of code as long as a condition is true. It reduces code repetition and improves efficiency.
+24. Types of loops in Java?
+Java provides three main types of loops: for, while, and do-while. Each is used based on different conditions and requirements.
+25. Difference between for loop and while loop?
+A for loop is used when the number of iterations is known in advance. A while loop is used when the number of iterations depends on a condition and is not fixed.
+26. What is break statement?
+The break statement is used to terminate a loop or switch statement immediately. Control moves to the next statement after the loop or switch.
+27. What is continue statement?
+The continue statement skips the current iteration of a loop and moves to the next iteration. It does not stop the loop completely.
+28. What will happen if we don’t write the main method?
+If the main method is not written, the program will compile successfully but will not run. The JVM will not find the entry point and will throw an error.
+29. Can we run a Java program without class?
+No, Java is an object-oriented language and all code must be inside a class. Without a class, the program cannot be compiled or executed.
+30. What happens if we don’t compile a Java program?
+If a Java program is not compiled, it cannot be executed. Compilation converts source code into bytecode, which is required by the JVM to run the program.
+31. Can a variable change its data type?
+No, once a variable is declared with a specific data type, it cannot change its type. However, its value can be changed within that type.
+32. What is the size of int in Java?
+The int data type occupies 4 bytes (32 bits) of memory. It can store values from -2³¹ to 2³¹-1.
+33. Why Java does not support pointers directly?
+Java does not support pointers to avoid security issues and direct memory access problems. Instead, it uses references, which are safer and easier to manage.
